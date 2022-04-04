@@ -1,1 +1,1 @@
-https://docs.google.com/spreadsheets/d/1A87wDIdCm48Hrf_fUiCqeJ-2WECmespn9FrGChqMuUQ/edit#gid=432232862
+https://docs.google.com/spreadsheets/d/1A87wDIdCm48Hrf_fUiCqeJ-2WECmespn9FrGChqMuUQ/edit?usp=sharing
